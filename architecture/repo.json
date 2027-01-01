@@ -1,0 +1,15 @@
+{
+  "schema": "msf-repo/v1",
+  "id": "metasoftwarefactorie/febuildkit",
+  "summary": "Checks CSS length conversion and unsafe value rejection directly from Framekit source.",
+  "provides": [
+    "framekit-css-check"
+  ],
+  "links": [],
+  "entrypoints": [
+    "README.md",
+    "scripts/check-css.mjs",
+    "src/core/css.ts",
+    "package.json"
+  ]
+}
